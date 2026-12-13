@@ -1,0 +1,9 @@
+
+name = "berts-ads-api"
+main = "src/index.js"
+compatibility_date = "2026-12-13"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "BERTS-ADS"
+database_id = "13c1df03-6c18-4c85-a254-41d48a3bc9c2"
